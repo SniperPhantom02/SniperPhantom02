@@ -372,7 +372,7 @@ const ashutosh = {
   TO ADD MORE: duplicate a row below
 -->
 
-| 🎯 | **National Level Rifle Shooter** — Represented at the National level in 10m Air Rifle |
+| 🎯 | **National Level Rifle Shooter** — National 50m Air Rifle Shooter |
 |---|---|
 | 🥇 | **Gold Medal — URJA (TIET)** — Rifle Shooting at Thapar Institute's sports fest |
 | 🥁 | **Indian Classical Tabla** — Learning since the age of 5; discipline, rhythm, consistency |
